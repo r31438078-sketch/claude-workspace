@@ -5,6 +5,7 @@ Where everything is and what state it is in. Update a section when its project c
 ## Learning journal
 - This repository, public, made on 25 Dec 2026. The Default environment's setup script clones it beside the session's repositories and writes ~/.claude/CLAUDE.md, which tells every session a person starts to pull it and follow CLAUDE.md here.
 - Private lessons go to the playbook instead, and only when the user says yes.
+- Checked on 25 Dec 2026: a fresh session ran git pull here first, read the lessons, and answered a question from them without being told where to look.
 
 ## The study app
 - Artifact 8911d2ae-be62-4999-8ac4-15f298452782 (pinned). Live version on 25 Dec 2026: 1798165881-3479. Check get_artifact for the current one.
