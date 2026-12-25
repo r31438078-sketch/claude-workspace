@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+node_modules/
+venv/
+.venv/
+*.log
+.DS_Store
+# rebuilt by tools/build.py and tools/master.py
+projects/medical-sims/projects/
+projects/medical-sims/out/
+projects/medical-sims/tests/shots/

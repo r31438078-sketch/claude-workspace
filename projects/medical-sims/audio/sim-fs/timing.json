@@ -1,0 +1,365 @@
+{
+ "id": "sim-fs",
+ "total": 139.455,
+ "scenes": [
+  {
+   "n": 1,
+   "key": "who",
+   "start": 0.0,
+   "len": 18.668,
+   "lines": [
+    {
+     "s": 0.9,
+     "e": 6.789,
+     "sub": "Febrile seizures happen between 6 months and 5 years of age, with a peak at 12 to 18 months."
+    },
+    {
+     "s": 7.209,
+     "e": 11.312,
+     "sub": "By definition, the child has a temperature of 38 °C or more,"
+    },
+    {
+     "s": 11.552,
+     "e": 17.348,
+     "sub": "no infection of the nervous system or metabolic cause, and no earlier seizure without fever."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "key": "looks",
+   "start": 18.668,
+   "len": 20.595,
+   "lines": [
+    {
+     "s": 0.45,
+     "e": 4.403,
+     "sub": "A simple febrile seizure is generalized, usually tonic-clonic."
+    },
+    {
+     "s": 4.823,
+     "e": 10.207,
+     "sub": "It begins with loss of consciousness, sometimes a cry, and upward rolling of the eyes;"
+    },
+    {
+     "s": 10.447,
+     "e": 14.265,
+     "sub": "then tonic stiffening, and rhythmic clonic jerks that slow and stop."
+    },
+    {
+     "s": 14.685,
+     "e": 19.275,
+     "sub": "A short drowsy period follows, and the child is back to normal within minutes."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "key": "clock",
+   "start": 39.262,
+   "len": 13.941,
+   "lines": [
+    {
+     "s": 0.45,
+     "e": 7.165,
+     "sub": "Most convulsions are brief: a generalized tonic-clonic seizure usually stops within 1 to 2 minutes."
+    },
+    {
+     "s": 7.585,
+     "e": 12.621,
+     "sub": "But a convulsion going on beyond 5 minutes should be treated as status epilepticus."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "key": "first5",
+   "start": 53.203,
+   "len": 29.442,
+   "lines": [
+    {
+     "s": 0.45,
+     "e": 6.296,
+     "sub": "Turn the child on to the side, in the recovery position, to protect the airway and prevent injury."
+    },
+    {
+     "s": 6.716,
+     "e": 9.951,
+     "sub": "If the mouth is open, clear it, and gently extend the head."
+    },
+    {
+     "s": 10.371,
+     "e": 14.365,
+     "sub": "Do not force the mouth open, or put anything, even a finger, into it."
+    },
+    {
+     "s": 14.785,
+     "e": 20.464,
+     "sub": "Secure the airway, breathing and circulation, and give oxygen by nasal cannula or mask."
+    },
+    {
+     "s": 20.884,
+     "e": 23.375,
+     "sub": "Check the blood glucose at once with a finger-stick."
+    },
+    {
+     "s": 23.795,
+     "e": 28.122,
+     "sub": "And keep a bag-valve-mask at hand before any benzodiazepine is given."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "key": "at5",
+   "start": 82.646,
+   "len": 24.159,
+   "lines": [
+    {
+     "s": 0.45,
+     "e": 7.283,
+     "sub": "If the convulsion lasts 5 minutes or more, or the child arrives still convulsing, treat it as status epilepticus."
+    },
+    {
+     "s": 7.703,
+     "e": 14.304,
+     "sub": "Give a benzodiazepine. A second dose may follow if the seizure continues, but no more than two doses."
+    },
+    {
+     "s": 14.724,
+     "e": 19.924,
+     "sub": "Every benzodiazepine can depress breathing, so watch breathing and support it when needed."
+    },
+    {
+     "s": 20.344,
+     "e": 22.839,
+     "sub": "The doses are in the app's Drug doses section."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "key": "second",
+   "start": 106.805,
+   "len": 23.748,
+   "lines": [
+    {
+     "s": 0.45,
+     "e": 6.525,
+     "sub": "If the seizure continues 5 minutes after the second dose, give one second-line drug intravenously,"
+    },
+    {
+     "s": 6.765,
+     "e": 15.799,
+     "sub": "such as fosphenytoin, valproate or levetiracetam; valproate is avoided under 2 years and in liver or mitochondrial disease."
+    },
+    {
+     "s": 16.219,
+     "e": 22.428,
+     "sub": "About half the children stop seizing with a second-line drug; seizures that persist need intensive care."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "key": "take",
+   "start": 130.553,
+   "len": 8.902,
+   "lines": [
+    {
+     "s": 0.45,
+     "e": 4.151,
+     "sub": "In the first minutes: side, airway, oxygen and glucose."
+    },
+    {
+     "s": 4.571,
+     "e": 7.582,
+     "sub": "At 5 minutes: treat it as status epilepticus."
+    }
+   ]
+  }
+ ],
+ "cues": [
+  {
+   "s": 0.9,
+   "e": 3.877,
+   "text": "Febrile seizures happen between 6 months and 5"
+  },
+  {
+   "s": 3.877,
+   "e": 6.789,
+   "text": "years of age, with a peak at 12 to 18 months."
+  },
+  {
+   "s": 7.209,
+   "e": 11.312,
+   "text": "By definition, the child has a temperature of 38 °C or more,"
+  },
+  {
+   "s": 11.552,
+   "e": 14.545,
+   "text": "no infection of the nervous system or metabolic"
+  },
+  {
+   "s": 14.545,
+   "e": 17.348,
+   "text": "cause, and no earlier seizure without fever."
+  },
+  {
+   "s": 19.117,
+   "e": 23.07,
+   "text": "A simple febrile seizure is generalized, usually tonic-clonic."
+  },
+  {
+   "s": 23.49,
+   "e": 25.834,
+   "text": "It begins with loss of consciousness,"
+  },
+  {
+   "s": 25.834,
+   "e": 28.875,
+   "text": "sometimes a cry, and upward rolling of the eyes;"
+  },
+  {
+   "s": 29.115,
+   "e": 32.933,
+   "text": "then tonic stiffening, and rhythmic clonic jerks that slow and stop."
+  },
+  {
+   "s": 33.353,
+   "e": 37.942,
+   "text": "A short drowsy period follows, and the child is back to normal within minutes."
+  },
+  {
+   "s": 39.712,
+   "e": 43.412,
+   "text": "Most convulsions are brief: a generalized tonic-clonic"
+  },
+  {
+   "s": 43.412,
+   "e": 46.427,
+   "text": "seizure usually stops within 1 to 2 minutes."
+  },
+  {
+   "s": 46.847,
+   "e": 51.883,
+   "text": "But a convulsion going on beyond 5 minutes should be treated as status epilepticus."
+  },
+  {
+   "s": 53.653,
+   "e": 57.028,
+   "text": "Turn the child on to the side, in the recovery position,"
+  },
+  {
+   "s": 57.028,
+   "e": 59.499,
+   "text": "to protect the airway and prevent injury."
+  },
+  {
+   "s": 59.919,
+   "e": 63.154,
+   "text": "If the mouth is open, clear it, and gently extend the head."
+  },
+  {
+   "s": 63.574,
+   "e": 67.568,
+   "text": "Do not force the mouth open, or put anything, even a finger, into it."
+  },
+  {
+   "s": 67.988,
+   "e": 70.96,
+   "text": "Secure the airway, breathing and circulation,"
+  },
+  {
+   "s": 70.96,
+   "e": 73.667,
+   "text": "and give oxygen by nasal cannula or mask."
+  },
+  {
+   "s": 74.087,
+   "e": 76.579,
+   "text": "Check the blood glucose at once with a finger-stick."
+  },
+  {
+   "s": 76.999,
+   "e": 81.326,
+   "text": "And keep a bag-valve-mask at hand before any benzodiazepine is given."
+  },
+  {
+   "s": 83.096,
+   "e": 88.038,
+   "text": "If the convulsion lasts 5 minutes or more, or the child arrives still convulsing,"
+  },
+  {
+   "s": 88.038,
+   "e": 89.929,
+   "text": "treat it as status epilepticus."
+  },
+  {
+   "s": 90.349,
+   "e": 93.649,
+   "text": "Give a benzodiazepine. A second dose may follow if"
+  },
+  {
+   "s": 93.649,
+   "e": 96.949,
+   "text": "the seizure continues, but no more than two doses."
+  },
+  {
+   "s": 97.369,
+   "e": 99.882,
+   "text": "Every benzodiazepine can depress breathing,"
+  },
+  {
+   "s": 99.882,
+   "e": 102.569,
+   "text": "so watch breathing and support it when needed."
+  },
+  {
+   "s": 102.989,
+   "e": 105.485,
+   "text": "The doses are in the app's Drug doses section."
+  },
+  {
+   "s": 107.255,
+   "e": 110.449,
+   "text": "If the seizure continues 5 minutes after the second"
+  },
+  {
+   "s": 110.449,
+   "e": 113.33,
+   "text": "dose, give one second-line drug intravenously,"
+  },
+  {
+   "s": 113.57,
+   "e": 119.79,
+   "text": "such as fosphenytoin, valproate or levetiracetam; valproate is avoided under 2 years"
+  },
+  {
+   "s": 119.79,
+   "e": 122.604,
+   "text": "and in liver or mitochondrial disease."
+  },
+  {
+   "s": 123.024,
+   "e": 126.339,
+   "text": "About half the children stop seizing with a second-line"
+  },
+  {
+   "s": 126.339,
+   "e": 129.233,
+   "text": "drug; seizures that persist need intensive care."
+  },
+  {
+   "s": 131.003,
+   "e": 134.704,
+   "text": "In the first minutes: side, airway, oxygen and glucose."
+  },
+  {
+   "s": 135.124,
+   "e": 138.135,
+   "text": "At 5 minutes: treat it as status epilepticus."
+  }
+ ],
+ "voice": "Kokoro af_heart 0.95x"
+}

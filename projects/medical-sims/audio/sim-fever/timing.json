@@ -1,0 +1,315 @@
+{
+ "id": "sim-fever",
+ "total": 129.758,
+ "scenes": [
+  {
+   "n": 1,
+   "key": "hook",
+   "start": 0.0,
+   "len": 11.952,
+   "lines": [
+    {
+     "s": 0.9,
+     "e": 5.031,
+     "sub": "The thermometer is climbing, yet the skin is cold and the patient shivers."
+    },
+    {
+     "s": 5.451,
+     "e": 10.632,
+     "sub": "This simulation shows why, using the body's thermostat: the hypothalamic set point."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "key": "normal",
+   "start": 11.952,
+   "len": 19.131,
+   "lines": [
+    {
+     "s": 0.45,
+     "e": 7.521,
+     "sub": "The set point normally holds core temperature between 36.5 and 37.5 °C."
+    },
+    {
+     "s": 7.941,
+     "e": 12.719,
+     "sub": "It swings a little each day: lowest around 8 a.m., highest around 4 p.m."
+    },
+    {
+     "s": 13.139,
+     "e": 17.811,
+     "sub": "In adults, an oral temperature above 37.7 °C is fever."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "key": "pyrogen",
+   "start": 31.083,
+   "len": 28.557,
+   "lines": [
+    {
+     "s": 0.45,
+     "e": 5.124,
+     "sub": "Microbial products such as endotoxin act as exogenous pyrogens."
+    },
+    {
+     "s": 5.544,
+     "e": 11.846,
+     "sub": "They trigger myeloid and endothelial cells to release IL-1, IL-6 and TNF."
+    },
+    {
+     "s": 12.266,
+     "e": 19.87,
+     "sub": "These cytokines act on the endothelium of the OVLT, a circumventricular organ, and PGE2 rises."
+    },
+    {
+     "s": 20.29,
+     "e": 27.237,
+     "sub": "PGE2 acts on EP3 receptors; cAMP is released, and the set point goes up."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "key": "chase",
+   "start": 59.64,
+   "len": 16.146,
+   "lines": [
+    {
+     "s": 0.45,
+     "e": 4.672,
+     "sub": "Now the blood is cooler than the new set point, so the body works to gain heat."
+    },
+    {
+     "s": 5.092,
+     "e": 8.947,
+     "sub": "Skin vessels constrict to conserve heat, so the skin feels cold."
+    },
+    {
+     "s": 9.367,
+     "e": 11.073,
+     "sub": "Muscles shiver to produce heat."
+    },
+    {
+     "s": 11.493,
+     "e": 14.826,
+     "sub": "Temperature climbs until the blood reaches the new set point."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "key": "antipyretic",
+   "start": 75.786,
+   "len": 23.017,
+   "lines": [
+    {
+     "s": 0.45,
+     "e": 7.412,
+     "sub": "Antipyretics lower brain PGE2 by inhibiting cyclooxygenase, so the raised set point comes down."
+    },
+    {
+     "s": 7.832,
+     "e": 9.985,
+     "sub": "As the fever breaks, sweats can follow."
+    },
+    {
+     "s": 10.405,
+     "e": 16.452,
+     "sub": "PGE2 in the tissues causes muscle and joint aches, and antipyretics relieve those too."
+    },
+    {
+     "s": 16.872,
+     "e": 21.697,
+     "sub": "Paracetamol is preferred, because aspirin and NSAIDs affect platelets and the gut."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "key": "hyper",
+   "start": 98.803,
+   "len": 21.025,
+   "lines": [
+    {
+     "s": 0.45,
+     "e": 4.51,
+     "sub": "In hyperthermia the set point does not change, and there are no pyrogens."
+    },
+    {
+     "s": 4.93,
+     "e": 9.925,
+     "sub": "Heat exposure, or drugs that impair heat loss, drive temperature above the set point."
+    },
+    {
+     "s": 10.345,
+     "e": 14.928,
+     "sub": "It can be rapidly fatal, and antipyretics do not work, so cool the patient."
+    },
+    {
+     "s": 15.348,
+     "e": 19.705,
+     "sub": "In heat stroke the skin is hot and dry; in a rising fever it can be cold."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "key": "take",
+   "start": 119.828,
+   "len": 9.93,
+   "lines": [
+    {
+     "s": 0.45,
+     "e": 4.426,
+     "sub": "Fever: the thermostat is turned up, and antipyretics turn it down."
+    },
+    {
+     "s": 4.846,
+     "e": 8.61,
+     "sub": "Hyperthermia: the thermostat is normal, so cool the patient."
+    }
+   ]
+  }
+ ],
+ "cues": [
+  {
+   "s": 0.9,
+   "e": 5.031,
+   "text": "The thermometer is climbing, yet the skin is cold and the patient shivers."
+  },
+  {
+   "s": 5.451,
+   "e": 10.632,
+   "text": "This simulation shows why, using the body's thermostat: the hypothalamic set point."
+  },
+  {
+   "s": 12.402,
+   "e": 19.474,
+   "text": "The set point normally holds core temperature between 36.5 and 37.5 °C."
+  },
+  {
+   "s": 19.894,
+   "e": 24.672,
+   "text": "It swings a little each day: lowest around 8 a.m., highest around 4 p.m."
+  },
+  {
+   "s": 25.092,
+   "e": 29.763,
+   "text": "In adults, an oral temperature above 37.7 °C is fever."
+  },
+  {
+   "s": 31.533,
+   "e": 36.207,
+   "text": "Microbial products such as endotoxin act as exogenous pyrogens."
+  },
+  {
+   "s": 36.627,
+   "e": 42.929,
+   "text": "They trigger myeloid and endothelial cells to release IL-1, IL-6 and TNF."
+  },
+  {
+   "s": 43.349,
+   "e": 47.519,
+   "text": "These cytokines act on the endothelium of the OVLT,"
+  },
+  {
+   "s": 47.519,
+   "e": 50.953,
+   "text": "a circumventricular organ, and PGE2 rises."
+  },
+  {
+   "s": 51.373,
+   "e": 58.32,
+   "text": "PGE2 acts on EP3 receptors; cAMP is released, and the set point goes up."
+  },
+  {
+   "s": 60.09,
+   "e": 64.311,
+   "text": "Now the blood is cooler than the new set point, so the body works to gain heat."
+  },
+  {
+   "s": 64.731,
+   "e": 68.586,
+   "text": "Skin vessels constrict to conserve heat, so the skin feels cold."
+  },
+  {
+   "s": 69.006,
+   "e": 70.713,
+   "text": "Muscles shiver to produce heat."
+  },
+  {
+   "s": 71.133,
+   "e": 74.466,
+   "text": "Temperature climbs until the blood reaches the new set point."
+  },
+  {
+   "s": 76.236,
+   "e": 79.421,
+   "text": "Antipyretics lower brain PGE2 by inhibiting"
+  },
+  {
+   "s": 79.421,
+   "e": 83.198,
+   "text": "cyclooxygenase, so the raised set point comes down."
+  },
+  {
+   "s": 83.618,
+   "e": 85.771,
+   "text": "As the fever breaks, sweats can follow."
+  },
+  {
+   "s": 86.191,
+   "e": 89.25,
+   "text": "PGE2 in the tissues causes muscle and joint"
+  },
+  {
+   "s": 89.25,
+   "e": 92.238,
+   "text": "aches, and antipyretics relieve those too."
+  },
+  {
+   "s": 92.658,
+   "e": 97.483,
+   "text": "Paracetamol is preferred, because aspirin and NSAIDs affect platelets and the gut."
+  },
+  {
+   "s": 99.253,
+   "e": 103.313,
+   "text": "In hyperthermia the set point does not change, and there are no pyrogens."
+  },
+  {
+   "s": 103.733,
+   "e": 106.469,
+   "text": "Heat exposure, or drugs that impair heat loss,"
+  },
+  {
+   "s": 106.469,
+   "e": 108.728,
+   "text": "drive temperature above the set point."
+  },
+  {
+   "s": 109.148,
+   "e": 113.731,
+   "text": "It can be rapidly fatal, and antipyretics do not work, so cool the patient."
+  },
+  {
+   "s": 114.151,
+   "e": 118.508,
+   "text": "In heat stroke the skin is hot and dry; in a rising fever it can be cold."
+  },
+  {
+   "s": 120.278,
+   "e": 124.254,
+   "text": "Fever: the thermostat is turned up, and antipyretics turn it down."
+  },
+  {
+   "s": 124.674,
+   "e": 128.438,
+   "text": "Hyperthermia: the thermostat is normal, so cool the patient."
+  }
+ ],
+ "voice": "Kokoro af_heart 0.95x"
+}

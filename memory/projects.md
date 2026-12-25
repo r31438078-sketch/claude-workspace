@@ -1,0 +1,30 @@
+# Projects
+
+Where everything is and what state it is in. Update a section when its project changes. The artifacts are private to the user's account, so listing their ids here is safe.
+
+## The study app
+- Artifact 8911d2ae-be62-4999-8ac4-15f298452782 (pinned). Live version on 25 Dec 2026: 1798165881-3479. Check get_artifact for the current one.
+- Files: index.html (the whole app), content.json (all content, with the simulations under sims), style.css, v7.js and DESIGN.md (reference copies the page does not load), lesson videos (video.mp4 and poster.jpg for fever; cough/, abd/, fs/), simulations in sim/ (fever, cough, abd, fs: 720p .mp4, .jpg, .vtt), production notes in package/ and <chapter>/package/, images in img/ and img/th/.
+- v8, 25 Dec 2026: video first. Watch is second in navigation; home leads with the next video; a Watch page per chapter; one player (back or forward 10 s, speed 0.75 to 2x remembered, scene list, verified basis, transcript, resume, keyboard); captions off by default; a quick check after each video, then Up next, with no auto-play. 35 Playwright checks passed on desktop and phone.
+- Simulation sources and tests: projects/medical-sims/.
+
+## Simulation videos
+- Fever, "the body's thermostat" (2:10); cough, "the reflex, step by step" (1:47); abdominal pain, "why appendicitis pain moves" (1:50); febrile seizure, "the first minutes" (2:20).
+- The 1080p masters were sent to the user on 25 Dec 2026; the 720p copies are in the app's sim/ folder. To remake or change one, see projects/medical-sims/README.md.
+
+## Video studio (free video maker)
+- Artifact cca2f2dc-2d05-4344-8d63-7a85f2df97ae (pinned). The engine (engine/*.py, setup.sh, SKILL.md) is in the artifact's files; jobs and status are in its database.
+- Scheduled tasks (list_triggers): "Video studio renderer" (the page starts it), "Video studio weekly upkeep" (Sundays), "Kaggle check for Video studio" (one run on 25 Dec 2026).
+- Free GPU routes: Hugging Face ZeroGPU and Kaggle; their keys are saved as network secrets on the Default environment. On 24 Dec Kaggle refused the account as too new; status/engines records the latest check.
+
+## My agent (personal assistant)
+- Playbook: the my-agent plugin (skill my-agent:my-assistant) and the playbook collection of the My agent page's database. Keep the two in step; after a change, the user has to press Save plugin.
+- Page: artifact 5883daca-987f-41a0-b26b-12c53a86dcdf (pinned). Tasks queue in its database; the "My agent runner" scheduled task does them when the page starts it.
+
+## Skills and setup
+- Public repository r31438078-sketch/claude-skills: the user's own skills in .claude/skills/ (youtube-research, skill-autopilot, medical-learning-app, video-render-quality, capacity-building-kit, presentations-and-reports, credit-saver, poe-review-reports, code-any-app) and copies of licensed third-party skills. Last commit on 24 Dec 2026: c7596b2.
+- The Default environment's setup script installs every skill at session start (pinned commits), the npm CLIs, matplotlib, raea and the Mesa Vulkan driver.
+- my-skills plugin: 0.3.0 is on the account; 0.4.0 (adds code-any-app) was sent on 24 Dec 2026 and waits for the user to press Save plugin.
+
+## Open offers (ask before acting)
+- Redo the report-table tint fix in claude-skills (see lessons, 2026-12-22).

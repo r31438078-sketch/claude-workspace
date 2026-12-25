@@ -1,0 +1,303 @@
+{
+ "id": "sim-cough",
+ "total": 106.2,
+ "scenes": [
+  {
+   "n": 1,
+   "key": "reflex",
+   "start": 0.0,
+   "len": 9.939,
+   "lines": [
+    {
+     "s": 0.9,
+     "e": 6.296,
+     "sub": "Cough is a protective reflex: it clears secretions and foreign material from the airways."
+    },
+    {
+     "s": 6.716,
+     "e": 8.619,
+     "sub": "Here is one cough, step by step."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "key": "arc",
+   "start": 9.939,
+   "len": 17.766,
+   "lines": [
+    {
+     "s": 0.45,
+     "e": 6.064,
+     "sub": "Irritant or chemical stimuli in the larynx, the carina and the bronchi set off the reflex."
+    },
+    {
+     "s": 6.484,
+     "e": 12.21,
+     "sub": "Impulses travel mainly in the vagus nerve, and the superior laryngeal nerve, to the brainstem."
+    },
+    {
+     "s": 12.63,
+     "e": 16.446,
+     "sub": "There, the nucleus tractus solitarius drives the cough sequence."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "key": "inspire",
+   "start": 27.705,
+   "len": 4.713,
+   "lines": [
+    {
+     "s": 0.45,
+     "e": 3.393,
+     "sub": "First, about 2.5 litres of air are breathed in."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "key": "compress",
+   "start": 32.417,
+   "len": 16.209,
+   "lines": [
+    {
+     "s": 0.45,
+     "e": 3.513,
+     "sub": "The epiglottis and vocal cords close, trapping the air."
+    },
+    {
+     "s": 3.933,
+     "e": 7.838,
+     "sub": "The abdominal and internal intercostal muscles contract hard."
+    },
+    {
+     "s": 8.258,
+     "e": 14.889,
+     "sub": "Pressure in the lungs rises to 100 mmHg or more; Harrison's gives up to 300."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "key": "burst",
+   "start": 48.627,
+   "len": 8.936,
+   "lines": [
+    {
+     "s": 0.45,
+     "e": 4.608,
+     "sub": "Then the cords open suddenly, and air bursts out at very high velocity,"
+    },
+    {
+     "s": 4.848,
+     "e": 7.616,
+     "sub": "carrying secretions and foreign material out with it."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "key": "cilia",
+   "start": 57.562,
+   "len": 19.054,
+   "lines": [
+    {
+     "s": 0.45,
+     "e": 5.108,
+     "sub": "Between coughs, a quieter system keeps working: the mucociliary escalator."
+    },
+    {
+     "s": 5.528,
+     "e": 7.356,
+     "sub": "Airway mucus traps particles."
+    },
+    {
+     "s": 7.776,
+     "e": 13.026,
+     "sub": "About 200 cilia on each cell beat 10 to 20 times a second, towards the pharynx."
+    },
+    {
+     "s": 13.446,
+     "e": 17.734,
+     "sub": "They move the mucus a few millimetres a minute, to be swallowed or coughed out."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "key": "acei",
+   "start": 76.616,
+   "len": 21.451,
+   "lines": [
+    {
+     "s": 0.45,
+     "e": 4.305,
+     "sub": "ACE inhibitors cause cough in 5 to 30 percent of users."
+    },
+    {
+     "s": 4.725,
+     "e": 7.808,
+     "sub": "It is not dose-related, and it is linked to bradykinin."
+    },
+    {
+     "s": 8.228,
+     "e": 12.92,
+     "sub": "Stop the drug in anyone with an unexplained chronic cough, whenever it was started."
+    },
+    {
+     "s": 13.34,
+     "e": 20.131,
+     "sub": "If the cough hasn't eased after a month off, the drug is unlikely to be the cause. ARBs don't cause cough."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "key": "take",
+   "start": 98.067,
+   "len": 8.132,
+   "lines": [
+    {
+     "s": 0.45,
+     "e": 3.303,
+     "sub": "Sense, signal, breathe in, close, compress, burst."
+    },
+    {
+     "s": 3.723,
+     "e": 6.812,
+     "sub": "And between coughs, the cilia keep the escalator moving."
+    }
+   ]
+  }
+ ],
+ "cues": [
+  {
+   "s": 0.9,
+   "e": 3.292,
+   "text": "Cough is a protective reflex: it clears"
+  },
+  {
+   "s": 3.292,
+   "e": 6.296,
+   "text": "secretions and foreign material from the airways."
+  },
+  {
+   "s": 6.716,
+   "e": 8.619,
+   "text": "Here is one cough, step by step."
+  },
+  {
+   "s": 10.389,
+   "e": 13.101,
+   "text": "Irritant or chemical stimuli in the larynx,"
+  },
+  {
+   "s": 13.101,
+   "e": 16.003,
+   "text": "the carina and the bronchi set off the reflex."
+  },
+  {
+   "s": 16.423,
+   "e": 19.009,
+   "text": "Impulses travel mainly in the vagus nerve,"
+  },
+  {
+   "s": 19.009,
+   "e": 22.149,
+   "text": "and the superior laryngeal nerve, to the brainstem."
+  },
+  {
+   "s": 22.569,
+   "e": 26.385,
+   "text": "There, the nucleus tractus solitarius drives the cough sequence."
+  },
+  {
+   "s": 28.155,
+   "e": 31.097,
+   "text": "First, about 2.5 litres of air are breathed in."
+  },
+  {
+   "s": 32.867,
+   "e": 35.931,
+   "text": "The epiglottis and vocal cords close, trapping the air."
+  },
+  {
+   "s": 36.351,
+   "e": 40.255,
+   "text": "The abdominal and internal intercostal muscles contract hard."
+  },
+  {
+   "s": 40.675,
+   "e": 47.307,
+   "text": "Pressure in the lungs rises to 100 mmHg or more; Harrison's gives up to 300."
+  },
+  {
+   "s": 49.077,
+   "e": 53.234,
+   "text": "Then the cords open suddenly, and air bursts out at very high velocity,"
+  },
+  {
+   "s": 53.474,
+   "e": 56.242,
+   "text": "carrying secretions and foreign material out with it."
+  },
+  {
+   "s": 58.012,
+   "e": 62.67,
+   "text": "Between coughs, a quieter system keeps working: the mucociliary escalator."
+  },
+  {
+   "s": 63.09,
+   "e": 64.918,
+   "text": "Airway mucus traps particles."
+  },
+  {
+   "s": 65.338,
+   "e": 70.588,
+   "text": "About 200 cilia on each cell beat 10 to 20 times a second, towards the pharynx."
+  },
+  {
+   "s": 71.008,
+   "e": 75.296,
+   "text": "They move the mucus a few millimetres a minute, to be swallowed or coughed out."
+  },
+  {
+   "s": 77.066,
+   "e": 80.921,
+   "text": "ACE inhibitors cause cough in 5 to 30 percent of users."
+  },
+  {
+   "s": 81.341,
+   "e": 84.424,
+   "text": "It is not dose-related, and it is linked to bradykinin."
+  },
+  {
+   "s": 84.844,
+   "e": 89.536,
+   "text": "Stop the drug in anyone with an unexplained chronic cough, whenever it was started."
+  },
+  {
+   "s": 89.956,
+   "e": 95.26,
+   "text": "If the cough hasn't eased after a month off, the drug is unlikely to be the cause."
+  },
+  {
+   "s": 95.26,
+   "e": 96.747,
+   "text": "ARBs don't cause cough."
+  },
+  {
+   "s": 98.517,
+   "e": 101.371,
+   "text": "Sense, signal, breathe in, close, compress, burst."
+  },
+  {
+   "s": 101.791,
+   "e": 104.88,
+   "text": "And between coughs, the cilia keep the escalator moving."
+  }
+ ],
+ "voice": "Kokoro af_heart 0.95x"
+}

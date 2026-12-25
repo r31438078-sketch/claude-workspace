@@ -1,0 +1,276 @@
+{
+ "id": "sim-abd",
+ "total": 109.095,
+ "scenes": [
+  {
+   "n": 1,
+   "key": "three",
+   "start": 0.0,
+   "len": 6.445,
+   "lines": [
+    {
+     "s": 0.9,
+     "e": 5.125,
+     "sub": "Abdominal pain comes in three kinds, and appendicitis shows all three."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "key": "visceral",
+   "start": 6.445,
+   "len": 10.359,
+   "lines": [
+    {
+     "s": 0.45,
+     "e": 4.683,
+     "sub": "Visceral pain comes from stretch, spasm or ischaemia of a hollow organ."
+    },
+    {
+     "s": 5.103,
+     "e": 9.039,
+     "sub": "It is dull and cramping, poorly localised, and felt in the midline."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "key": "parietal",
+   "start": 16.804,
+   "len": 7.991,
+   "lines": [
+    {
+     "s": 0.45,
+     "e": 3.347,
+     "sub": "Parietal pain comes from inflamed peritoneum."
+    },
+    {
+     "s": 3.767,
+     "e": 6.671,
+     "sub": "It is sharp, well localised, and worse on movement."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "key": "referred",
+   "start": 24.795,
+   "len": 12.142,
+   "lines": [
+    {
+     "s": 0.45,
+     "e": 5.513,
+     "sub": "Referred pain is felt at a distant skin area supplied by the same spinal segments."
+    },
+    {
+     "s": 5.933,
+     "e": 10.822,
+     "sub": "The stomach, for example, refers to the epigastrium, through T7 to T9."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "key": "early",
+   "start": 36.937,
+   "len": 14.734,
+   "lines": [
+    {
+     "s": 0.45,
+     "e": 8.017,
+     "sub": "In appendicitis, visceral fibres enter the cord at T10 and T11, so the first pain is aching and periumbilical."
+    },
+    {
+     "s": 8.437,
+     "e": 13.414,
+     "sub": "Anorexia, nausea and a low fever go with it, and the pain comes before vomiting."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "key": "late",
+   "start": 51.671,
+   "len": 12.616,
+   "lines": [
+    {
+     "s": 0.45,
+     "e": 7.02,
+     "sub": "When the parietal peritoneum is inflamed, the pain becomes sharp and localises to the right iliac fossa."
+    },
+    {
+     "s": 7.44,
+     "e": 11.296,
+     "sub": "This migration is seen in 50 to 60 percent of patients."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "key": "signs",
+   "start": 64.287,
+   "len": 17.299,
+   "lines": [
+    {
+     "s": 0.45,
+     "e": 5.701,
+     "sub": "Look for McBurney's point tenderness, Rovsing's sign, a positive cough test and guarding."
+    },
+    {
+     "s": 6.121,
+     "e": 10.656,
+     "sub": "Psoas and obturator signs point to a retrocaecal or pelvic appendix."
+    },
+    {
+     "s": 11.076,
+     "e": 15.979,
+     "sub": "High fever with rigors in the first 24 hours makes appendicitis unlikely."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "key": "ddx",
+   "start": 81.586,
+   "len": 16.971,
+   "lines": [
+    {
+     "s": 0.45,
+     "e": 10.425,
+     "sub": "Periumbilical pain is not only appendicitis: think of gastroenteritis, small-bowel obstruction and, in the elderly, a ruptured aortic aneurysm."
+    },
+    {
+     "s": 10.845,
+     "e": 15.651,
+     "sub": "Mesenteric adenitis and Meckel's diverticulitis can mimic appendicitis."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "key": "take",
+   "start": 98.558,
+   "len": 10.538,
+   "lines": [
+    {
+     "s": 0.45,
+     "e": 9.218,
+     "sub": "The pain moves because its source changes: first visceral pain from the appendix itself, then parietal pain from the inflamed peritoneum."
+    }
+   ]
+  }
+ ],
+ "cues": [
+  {
+   "s": 0.9,
+   "e": 5.125,
+   "text": "Abdominal pain comes in three kinds, and appendicitis shows all three."
+  },
+  {
+   "s": 6.895,
+   "e": 11.127,
+   "text": "Visceral pain comes from stretch, spasm or ischaemia of a hollow organ."
+  },
+  {
+   "s": 11.547,
+   "e": 15.484,
+   "text": "It is dull and cramping, poorly localised, and felt in the midline."
+  },
+  {
+   "s": 17.254,
+   "e": 20.15,
+   "text": "Parietal pain comes from inflamed peritoneum."
+  },
+  {
+   "s": 20.57,
+   "e": 23.475,
+   "text": "It is sharp, well localised, and worse on movement."
+  },
+  {
+   "s": 25.245,
+   "e": 30.308,
+   "text": "Referred pain is felt at a distant skin area supplied by the same spinal segments."
+  },
+  {
+   "s": 30.728,
+   "e": 35.617,
+   "text": "The stomach, for example, refers to the epigastrium, through T7 to T9."
+  },
+  {
+   "s": 37.387,
+   "e": 43.219,
+   "text": "In appendicitis, visceral fibres enter the cord at T10 and T11, so the first pain is"
+  },
+  {
+   "s": 43.219,
+   "e": 44.954,
+   "text": "aching and periumbilical."
+  },
+  {
+   "s": 45.374,
+   "e": 50.351,
+   "text": "Anorexia, nausea and a low fever go with it, and the pain comes before vomiting."
+  },
+  {
+   "s": 52.121,
+   "e": 57.287,
+   "text": "When the parietal peritoneum is inflamed, the pain becomes sharp and localises to"
+  },
+  {
+   "s": 57.287,
+   "e": 58.691,
+   "text": "the right iliac fossa."
+  },
+  {
+   "s": 59.111,
+   "e": 62.967,
+   "text": "This migration is seen in 50 to 60 percent of patients."
+  },
+  {
+   "s": 64.737,
+   "e": 66.945,
+   "text": "Look for McBurney's point tenderness,"
+  },
+  {
+   "s": 66.945,
+   "e": 69.988,
+   "text": "Rovsing's sign, a positive cough test and guarding."
+  },
+  {
+   "s": 70.408,
+   "e": 74.943,
+   "text": "Psoas and obturator signs point to a retrocaecal or pelvic appendix."
+  },
+  {
+   "s": 75.363,
+   "e": 80.266,
+   "text": "High fever with rigors in the first 24 hours makes appendicitis unlikely."
+  },
+  {
+   "s": 82.036,
+   "e": 87.796,
+   "text": "Periumbilical pain is not only appendicitis: think of gastroenteritis, small-bowel"
+  },
+  {
+   "s": 87.796,
+   "e": 92.011,
+   "text": "obstruction and, in the elderly, a ruptured aortic aneurysm."
+  },
+  {
+   "s": 92.431,
+   "e": 97.238,
+   "text": "Mesenteric adenitis and Meckel's diverticulitis can mimic appendicitis."
+  },
+  {
+   "s": 99.008,
+   "e": 104.165,
+   "text": "The pain moves because its source changes: first visceral pain from the appendix"
+  },
+  {
+   "s": 104.165,
+   "e": 107.775,
+   "text": "itself, then parietal pain from the inflamed peritoneum."
+  }
+ ],
+ "voice": "Kokoro af_heart 0.95x"
+}
