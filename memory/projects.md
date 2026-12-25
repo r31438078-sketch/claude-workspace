@@ -24,6 +24,7 @@ Where everything is and what state it is in. Update a section when its project c
 
 ## My agent (personal assistant)
 - Playbook: the my-agent plugin (skill my-agent:my-assistant) and the playbook collection of the My agent page's database. Keep the two in step; after a change, the user has to press Save plugin.
+- 25 Dec 2026: two private notes added; the page's playbook copy is updated and my-agent 1.0.1 was sent to the user as a .plugin file, waiting for Save plugin.
 - Page: artifact 5883daca-987f-41a0-b26b-12c53a86dcdf (pinned). Tasks queue in its database; the "My agent runner" scheduled task does them when the page starts it.
 
 ## Skills and setup

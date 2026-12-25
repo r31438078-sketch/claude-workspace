@@ -36,10 +36,10 @@ Format: `- YYYY-MM-DD: the lesson (why, or where it came from)`. Keep it under a
 ## This environment
 - 2026-12-25: The container is wiped after a while. Keep anything worth keeping in this repository, an artifact or claude-skills.
 - 2026-12-25: The Default environment's setup script may have at most 100 lines of 200 bytes each, and it is nearly full: merge lines before adding any. It cannot fetch a private repository. This one is public: the script clones it beside the session's repositories and writes ~/.claude/CLAUDE.md, which every session loads, pointing here. Pushing still needs add_repo (access push).
-- 2026-12-24: A plugin saved with SavePlugin reaches only the sessions started after the save.
+- 2026-12-25: In a cloud session SavePlugin refuses. Zip the plugin folder's files as <name>.plugin and send it with SendUserFile; the user presses Save plugin on its card. A saved plugin reaches only the sessions started after the save.
 - 2026-12-25: rsync is not installed; copy folders with tar and --exclude.
 - 2026-12-25: To test the setup script without touching the live skills, run it from an empty folder with HOME set to a test folder that holds a copy of /root/.gitconfig. The proxy and certificate settings are environment variables, so they still apply.
 
 ## Public repositories
-- 2026-12-25: This repository is public. Keep private lessons out of it: offer them for the private playbook instead ("For your playbook").
+- 2026-12-25: This repository is public. Keep private lessons out of it: offer them for the private playbook instead ("For your playbook"), after checking that the playbook (collection playbook of the My agent page's database) does not already hold them.
 - 2026-12-25: Fonts under the SIL Open Font License may go into a public repository only with their licence beside them; get it from google/fonts at ofl/<family>/OFL.txt.
