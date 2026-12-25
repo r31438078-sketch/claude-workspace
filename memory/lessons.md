@@ -16,8 +16,18 @@ Format: `- YYYY-MM-DD: the lesson (why, or where it came from)`. Keep it under a
 
 ## Video
 - 2026-12-24: Teaching simulations: schematic drawings marked "not to scale", a free AI voice (Kokoro), no music or sound effects, each label appears as its word is spoken, captions off by default with a toggle, and a quick check after each video. Use only statements already verified in the app.
-- 2026-12-24: No drug doses in videos or quick checks; point to the app's Drug doses section instead.
+- 2026-12-25: Videos say and show every drug dose exactly (patient group, route, dose, maximum, repeat); never send the viewer to a text page. This replaces the 24 Dec rule of no doses in videos.
+- 2026-12-25: The study app gets a full video series per topic: every item of every section said aloud and shown, nothing summarised or skipped; one subject per video, about 8 to 10 minutes and under 30 MB, with Part 2 and more as needed, and Play all. This replaces the earlier keep-videos-short rule and any skill that asks for short lessons. The present lessons stay as quick overviews and do not count as coverage.
+- 2026-12-25: Series videos: moving pictures, not bullet slides; only key words and figures on screen, readable on a phone; real openly licensed images with credits, pointing at each finding; MCQs are read, then a 5-second pause, then every option explained. Kokoro af_heart at 0.95, a full pause at every full stop, numbers and units in words. A CORRECTED statement is taught correct first, then what the book printed and why; a REMOVED one is shown as rejected with the app's reason. Ask the user when two parts of the app disagree.
+- 2026-12-25: Series workflow: start a topic with its video list, update the app as each video passes its checks, then stop after the topic, report per section and wait for approval before the next topic.
 - 2026-12-24: Mastering: two-pass loudnorm to -16 LUFS and -1.5 dBTP at 48 kHz; a 1080p master plus a 720p copy for the app; captions of at most two lines of 42 characters, timed to the spoken words (faster-whisper).
+- 2026-12-25: Quiet narration needs loudnorm's limiter to reach -16 LUFS, and the AAC encode adds about 1 dB: measure the finished file's true peak and redo the audio with a lower ceiling until it is under -1.2 dBTP (a video came out at +0.3).
+- 2026-12-25: Speech for the voice (Kokoro with misaki) is written by meaning, not by symbol. A bare 1 takes the singular; a slash is per, over, or, a drug pair or a list by context; dosing patterns like 1-1-1 and table numbers like 231-1 are not ranges. Before voicing a topic, list how every slash and short form will be read.
+- 2026-12-25: misaki reads a spelled short form that starts with A ("A K I", "A L T", "8 A M") as the article "uh": give that A its letter sound inline, [A](/ˈA/), and use the caption to leave a real article alone ("A PPI"). Capitals said as words (STAT, DRESS, ELISA, PET, NICE) and AND written for emphasis must not be spelled.
+- 2026-12-25: Rare medical words fall back to espeak and come out wrong: list the words misaki does not know and give each its phonemes inline, [word](/phonemes/). Words one sound apart (hyperthermia, hypothermia) need phonemes and a check that fails when one is heard as the other.
+- 2026-12-25: Whisper does not know rare words ("Aedes" comes out "yeeties"). To tell an unknown word from a wrong sound, transcribe the line again with the word as a capitalised one-word hint. A whole-line hint is copied back (useless), a hint sometimes returns nothing (retry without), and split words must count ("anti pseudomonal").
+- 2026-12-25: Teaching frames: a figure belongs to its own line and goes at the next one; no frame shows only a heading (an opening icon fills it, clear of the section card). Extend the layout check to every new kind of element and prove each check catches the bug it is for.
+- 2026-12-25: A render queue that waits on file times misses changes made elsewhere (new speech rules change the voice, not the script): store a fingerprint of the voiced text with the narration and refuse a stale one.
 - 2026-12-24: Photoreal footage needs a paid model through vidIQ: quote first, and at 20 credits or more ask "This costs [total] credits. Proceed?". The free GPU routes (Hugging Face ZeroGPU, Kaggle) often fail; the Video studio's status/engines document records which ones work.
 
 ## The study app
@@ -28,6 +38,7 @@ Format: `- YYYY-MM-DD: the lesson (why, or where it came from)`. Keep it under a
 - 2026-12-25: Python's http.server ignores byte ranges, so videos do not seek in local tests; serve the test folder with projects/medical-sims/tests/rangeserve.py.
 - 2026-12-25: The lesson videos (video.mp4 and <chapter>/video.mp4) exist only in the live app. Local tests use stand-ins; never upload from a test folder.
 - 2026-12-25: Full-screen captions: build the text track in code (addTextTrack and VTTCue) from the app's own cue data, so no caption file has to load.
+- 2026-12-25: The series layer is patched onto a saved base page (series/src/app-base.html.txt in the app). Change the app's own code there, never in the patched page.
 - 2026-12-25: Progress lives in localStorage under nc_state_v1. New keys must not break old ones (lesson resume positions stay keyed by chapter id).
 
 ## Artifacts
@@ -38,6 +49,8 @@ Format: `- YYYY-MM-DD: the lesson (why, or where it came from)`. Keep it under a
 - 2026-12-25: The Default environment's setup script may have at most 100 lines of 200 bytes each, and it is nearly full: merge lines before adding any. It cannot fetch a private repository. This one is public: the script clones it beside the session's repositories and writes ~/.claude/CLAUDE.md, which every session loads, pointing here. Pushing still needs add_repo (access push).
 - 2026-12-25: In a cloud session SavePlugin refuses. Zip the plugin folder's files as <name>.plugin and send it with SendUserFile; the user presses Save plugin on its card. A saved plugin reaches only the sessions started after the save.
 - 2026-12-25: rsync is not installed; copy folders with tar and --exclude.
+- 2026-12-25: Stop only your own processes, by PID, and their children too: killing a shell leaves its node and Chrome running. Never pkill by a pattern. Do not edit a shell script while it runs; sh reads it as it goes.
+- 2026-12-25: Run a project's Python tools with its venv (num2words and kokoro are not in the system Python); under python -I a script must add its own folder to sys.path to import its neighbours.
 - 2026-12-25: To test the setup script without touching the live skills, run it from an empty folder with HOME set to a test folder that holds a copy of /root/.gitconfig. The proxy and certificate settings are environment variables, so they still apply.
 
 ## Public repositories

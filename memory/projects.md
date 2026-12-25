@@ -8,10 +8,12 @@ Where everything is and what state it is in. Update a section when its project c
 - Checked on 25 Dec 2026: a fresh session ran git pull here first, read the lessons, and answered a question from them without being told where to look.
 
 ## The study app
-- Artifact 8911d2ae-be62-4999-8ac4-15f298452782 (pinned). Live version on 25 Dec 2026: 1798165881-3479. Check get_artifact for the current one.
+- Artifact 8911d2ae-be62-4999-8ac4-15f298452782 (pinned). Live version on 25 Dec 2026: 1798187729-d3cc. Check get_artifact for the current one.
 - Files: index.html (the whole app), content.json (all content, with the simulations under sims), style.css, v7.js and DESIGN.md (reference copies the page does not load), lesson videos (video.mp4 and poster.jpg for fever; cough/, abd/, fs/), simulations in sim/ (fever, cough, abd, fs: 720p .mp4, .jpg, .vtt), production notes in package/ and <chapter>/package/, images in img/ and img/th/.
 - v8, 25 Dec 2026: video first. Watch is second in navigation; home leads with the next video; a Watch page per chapter; one player (back or forward 10 s, speed 0.75 to 2x remembered, scene list, verified basis, transcript, resume, keyboard); captions off by default; a quick check after each video, then Up next, with no auto-play. 35 Playwright checks passed on desktop and phone.
 - Simulation sources and tests: projects/medical-sims/.
+- Full video series (from 25 Dec 2026): every item of every section on video. 1,789 items listed with ids (Fever 322, Cough 500, Abdominal pain 592, Febrile seizures 375). Fever: 18 videos, 135 minutes. The item list, scripts, rendering code and README are in the app under series/src/, so a new session can continue from them; videos go to series/<chapter>/, the index to series/index.json.
+- 25 Dec 2026: Fever videos 1 to 4 went in (live version 1798187729-d3cc); then fixes to the speech rules (letter A in short forms, table numbers, capitals said as words) and to the checks (pronunciation, true peak) meant remaking all 18. Open: finish Fever, report per section, and wait for the user's approval before the other topics.
 
 ## Simulation videos
 - Fever, "the body's thermostat" (2:10); cough, "the reflex, step by step" (1:47); abdominal pain, "why appendicitis pain moves" (1:50); febrile seizure, "the first minutes" (2:20).
