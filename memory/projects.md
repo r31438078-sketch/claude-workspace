@@ -2,6 +2,10 @@
 
 Where everything is and what state it is in. Update a section when its project changes. The artifacts are private to the user's account, so listing their ids here is safe.
 
+## Learning journal
+- This repository, public, made on 25 Dec 2026. The Default environment's setup script clones it beside the session's repositories and writes ~/.claude/CLAUDE.md, which tells every session a person starts to pull it and follow CLAUDE.md here.
+- Private lessons go to the playbook instead, and only when the user says yes.
+
 ## The study app
 - Artifact 8911d2ae-be62-4999-8ac4-15f298452782 (pinned). Live version on 25 Dec 2026: 1798165881-3479. Check get_artifact for the current one.
 - Files: index.html (the whole app), content.json (all content, with the simulations under sims), style.css, v7.js and DESIGN.md (reference copies the page does not load), lesson videos (video.mp4 and poster.jpg for fever; cough/, abd/, fs/), simulations in sim/ (fever, cough, abd, fs: 720p .mp4, .jpg, .vtt), production notes in package/ and <chapter>/package/, images in img/ and img/th/.
@@ -23,7 +27,7 @@ Where everything is and what state it is in. Update a section when its project c
 
 ## Skills and setup
 - Public repository r31438078-sketch/claude-skills: the user's own skills in .claude/skills/ (youtube-research, skill-autopilot, medical-learning-app, video-render-quality, capacity-building-kit, presentations-and-reports, credit-saver, poe-review-reports, code-any-app) and copies of licensed third-party skills. Last commit on 24 Dec 2026: c7596b2.
-- The Default environment's setup script installs every skill at session start (pinned commits), the npm CLIs, matplotlib, raea and the Mesa Vulkan driver.
+- The Default environment's setup script (98 of its 100 lines) installs every skill at session start (pinned commits), clones this journal, writes ~/.claude/CLAUDE.md, and installs the npm CLIs, matplotlib, raea and the Mesa Vulkan driver.
 - my-skills plugin: 0.3.0 is on the account; 0.4.0 (adds code-any-app) was sent on 24 Dec 2026 and waits for the user to press Save plugin.
 
 ## Open offers (ask before acting)
