@@ -8,7 +8,7 @@ Where everything is and what state it is in. Update a section when its project c
 - Checked on 25 Dec 2026: a fresh session ran git pull here first, read the lessons, and answered a question from them without being told where to look.
 
 ## The study app
-- Artifact 8911d2ae-be62-4999-8ac4-15f298452782 (pinned). Live version on 26 Dec 2026: 1798274725-5ea1 (496 of the 512 files one version may hold, 247.1 MiB of 256). Check get_artifact for the current one.
+- Artifact 8911d2ae-be62-4999-8ac4-15f298452782 (pinned). Live version on 26 Dec 2026, night: 1798312012-c701 (502 of the 512 files one version may hold, 249.5 MiB of 256). Check get_artifact for the current one.
 - Files: index.html (the whole app), content.json (all content, with the simulations under sims), style.css, v7.js and DESIGN.md (reference copies the page does not load), lesson videos (video.mp4 and poster.jpg for fever; cough/, abd/, fs/), simulations in sim/ (fever, cough, abd, fs: 720p .mp4, .jpg, .vtt), production notes in package/ and <chapter>/package/, images in img/ and img/th/.
 - v8, 25 Dec 2026: video first. Watch is second in navigation; home leads with the next video; a Watch page per chapter; one player (back or forward 10 s, speed 0.75 to 2x remembered, scene list, verified basis, transcript, resume, keyboard); captions off by default; a quick check after each video, then Up next, with no auto-play. 35 Playwright checks passed on desktop and phone.
 - Simulation sources and tests: projects/medical-sims/.
@@ -28,6 +28,7 @@ Where everything is and what state it is in. Update a section when its project c
   19 and 21 (abd-11: "Liver" on the free-gas mark); the new rule fixes them but does worse on four pictures (labels sent to
   corners on long leaders, one covering the portal vein, one covering its own small ring). The rule must be rebalanced and
   Cough and Abdominal pain checked again before any remake or Febrile seizures (README, next steps).
+- 26 Dec 2026, night: Febrile seizures is done: 35 lessons drawn live (375 of 375 items), and the 16 Abdominal pain lessons the user agreed to remake are drawn live too, so all 1,789 items of the four topics are on video (Fever 18 videos, Abdominal pain 36, Cough 23 lessons, Febrile seizures 35). Every lesson passed its said-and-shown, transcript, layout and loudness checks; the app tests passed (storage 44, 56 and 32 checks per topic, series 42, app-wide 37, player 74 on each of 12 lessons). Fixed on the way: "thirty-eight" said without stress, a dose split at "i.v.", card text that dropped a verb before "one" or showed a word twice, and a player test that jumped past the end of short lessons. The 20 Abdominal pain videos not remade keep known faults (README). Asset storage: 705 uploads, 10.0 MB free; 128 old uploads (290.6 MB) are no longer played, mostly the old videos of the remade lessons, kept until the user says they may go. Open: the user's phone test; that deletion; the website on Cloudflare.
 
 ## Simulation videos
 - Fever, "the body's thermostat" (2:10); cough, "the reflex, step by step" (1:47); abdominal pain, "why appendicitis pain moves" (1:50); febrile seizure, "the first minutes" (2:20).
