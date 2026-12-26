@@ -30,7 +30,7 @@ Where everything is and what state it is in. Update a section when its project c
 
 ## My agent (personal assistant)
 - Playbook: the my-agent plugin (skill my-agent:my-assistant) and the playbook collection of the My agent page's database. Keep the two in step; after a change, the user has to press Save plugin.
-- 25 Dec 2026: two private notes added; the page's playbook copy is updated and my-agent 1.0.1 was sent to the user as a .plugin file, waiting for Save plugin. Sent again on 26 Dec 2026 at the user's request.
+- 25 Dec 2026: two private notes added; the page's playbook copy is updated and my-agent 1.0.1 was sent to the user as a .plugin file, waiting for Save plugin. Sent again on 26 Dec 2026 and saved by the user: 1.0.1 is on the account.
 - Page: artifact 5883daca-987f-41a0-b26b-12c53a86dcdf (pinned). Tasks queue in its database; the "My agent runner" scheduled task does them when the page starts it.
 
 ## Cine studio (camera moves from one photo)
@@ -42,7 +42,7 @@ Where everything is and what state it is in. Update a section when its project c
 ## Skills and setup
 - Public repository r31438078-sketch/claude-skills: the user's own skills in .claude/skills/ (youtube-research, skill-autopilot, medical-learning-app, video-render-quality, capacity-building-kit, presentations-and-reports, credit-saver, poe-review-reports, code-any-app, cine-studio) and copies of licensed third-party skills. Last commit on 25 Dec 2026: 0828c23 (cine-studio's selftest writes into a temporary folder).
 - The Default environment's setup script (99 of its 100 lines) installs every skill at session start (pinned commits), clones this journal, writes ~/.claude/CLAUDE.md, and installs the npm CLIs, matplotlib, OpenCV (for cine-studio), raea and the Mesa Vulkan driver.
-- my-skills plugin: on 26 Dec 2026 the user saved 0.5.1 (it replaced 0.3.0 and adds code-any-app and cine-studio; build with plugin/build.sh). 0.5.2 (cine-studio's self-test writes its clips to a temporary folder) was then sent and waits for Save plugin; the repository's plugin/plugin.json still says 0.5.1 until that bump is committed.
+- my-skills plugin: 0.5.2 is on the account (saved by the user on 26 Dec 2026; it replaced 0.5.1, which had replaced 0.3.0): 10 skills, built with plugin/build.sh; repository commit 5d80d1a has the same plugin.json.
 
 ## Open offers (ask before acting)
 - Redo the report-table tint fix in claude-skills (see lessons, 2026-12-22).
