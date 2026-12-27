@@ -8,7 +8,7 @@ Where everything is and what state it is in. Update a section when its project c
 - Checked on 25 Dec 2026: a fresh session ran git pull here first, read the lessons, and answered a question from them without being told where to look.
 
 ## The study app
-- Artifact 8911d2ae-be62-4999-8ac4-15f298452782 (pinned). Live version on 27 Dec 2026: 1798374186-51ac (439 of the 512 files one version may hold, 177.3 MiB of 256). Check get_artifact for the current one.
+- Artifact 8911d2ae-be62-4999-8ac4-15f298452782 (pinned). Live version on 27 Dec 2026: 1798374318-7ffb (439 of the 512 files one version may hold, 177.3 MiB of 256). Check get_artifact for the current one.
 - Files: index.html (the whole app), content.json (all content, with the simulations under sims), style.css, v7.js and DESIGN.md (reference copies the page does not load), lesson videos (video.mp4 and poster.jpg for fever; cough/, abd/, fs/), simulations in sim/ (fever, cough, abd, fs: 720p .mp4, .jpg, .vtt), production notes in package/ and <chapter>/package/, images in img/ and img/th/.
 - v8, 25 Dec 2026: video first. Watch is second in navigation; home leads with the next video; a Watch page per chapter; one player (back or forward 10 s, speed 0.75 to 2x remembered, scene list, verified basis, transcript, resume, keyboard); captions off by default; a quick check after each video, then Up next, with no auto-play. 35 Playwright checks passed on desktop and phone.
 - Simulation sources and tests: projects/medical-sims/.
