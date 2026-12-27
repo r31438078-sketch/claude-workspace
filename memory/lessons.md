@@ -78,6 +78,9 @@ Format: `- YYYY-MM-DD: the lesson (why, or where it came from)`. Keep it under a
 - 2026-12-26: In full screen the app's lesson player treats a tap as "show the controls" while they are hidden and as play or pause while they show, so a test that taps to bring the controls back must tap only while they are hidden (a sideways caption check paused the lesson that way).
 - 2026-12-26: Read small text in a full-size frame, or in the script, before raising an issue: 360-pixel contact sheets misread small words and numbers (FS-10 read as FS-19, and a word read that was not there).
 - 2026-12-26: A test that jumps to a fixed time must stay inside the shortest item: the study app's player test jumped to 200 s, past the end of a 195-s lesson, and failed while the player was right. It now jumps to 15 s before the end of a short lesson.
+- 2026-12-27: A speech fix reaches only voices made after it: the "Fig." rule of 26 December missed four lessons voiced before it. When adding a rule, list the voices made before it whose lines it changes, not only the scripts it changes.
+- 2026-12-27: The lesson stage reveals each `[data-in]` element by setting its `style.transform`, which replaces any inline transform: arrows turned round with an inline rotate pointed the wrong way. Draw a shape facing the way it must.
+- 2026-12-27: The voice often makes no pause at a middle dot: 20 of 49 dots in voiced lines had under 0.12 s of silence (measured from word times and loudness), so "don't suppress · dry and exhausting" ran together. Write a full stop or semicolon where a pause matters, and draw a line of several "a -> b" rules as one chip a rule, not as a chain.
 
 ## Artifacts
 - 2026-12-25: Before updating a multi-file artifact, call list_files for the live version and file hashes and check your base copy against them; publish_files in patch mode with base_version; then call list_files again and compare the sha256 of every file you sent.
